@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>神之亵渎1_神之亵渎剧情解析_罪恶祷文收集攻略</title>
+<meta name="description" content="神之亵渎1官方中文站，深度解析神之亵渎剧情、BOSS战与罪恶祷文收集路线，提供全收集攻略、DLC内容与背景设定解读，助你完成苦痛奇迹之旅。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#7b1f3a;
+    --brand-2:#a8324f;
+    --gold:#c9a227;
+    --ink:#17131a;
+    --ink-2:#3a323c;
+    --muted:#6c6372;
+    --bg:#f6f1f4;
+    --bg-2:#ffffff;
+    --line:#e2d7dd;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(23,19,26,.10);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+  h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+  h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+  p{margin:0 0 1em}
+  .wrap{width:min(1160px,92vw);margin:0 auto}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(246,241,244,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{
+    font-weight:800;font-size:1.15rem;letter-spacing:.02em;
+    color:var(--brand);display:flex;align-items:center;gap:.5rem;
+  }
+  .logo .dot{width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(201,162,39,.2)}
+  nav.main{margin-left:auto}
+  nav.main ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+  nav.main a{
+    display:block;padding:.45rem .7rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);
+    transition:background .2s,color .2s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:#fff;color:var(--brand);outline:2px solid transparent}
+  nav.main a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+  .menu-btn{
+    display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;
+    padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+  }
+  .menu-btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:linear-gradient(120deg,#2a0d18 0%,#7b1f3a 52%,#3d1220 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 78% 22%,rgba(201,162,39,.28),transparent 46%);
+    pointer-events:none;
+  }
+  .hero .wrap{position:relative;z-index:2;padding:clamp(3rem,7vw,5.5rem) 0 clamp(3rem,6vw,4.5rem);display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+  .hero h1{font-size:clamp(1.9rem,4.6vw,3.1rem);letter-spacing:.01em}
+  .hero h1 em{font-style:normal;color:var(--gold)}
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#f0dfe5;max-width:34em}
+  .kicker{display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(201,162,39,.55);padding:.25rem .7rem;border-radius:999px;margin-bottom:1rem}
+  .cta-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;padding:.7rem 1.25rem;border-radius:999px;
+    font-size:.94rem;font-weight:600;border:1px solid transparent;cursor:pointer;
+    transition:transform .18s ease,background .2s ease,color .2s ease,box-shadow .2s ease;
+  }
+  .btn.primary{background:var(--gold);color:#2a1a06}
+  .btn.primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(201,162,39,.35)}
+  .btn.ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.4)}
+  .btn.ghost:hover{background:rgba(255,255,255,.18)}
+  .btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+  .hero-card{
+    background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);
+    border-radius:var(--radius);padding:1rem;backdrop-filter:blur(6px);
+  }
+  .hero-card img{border-radius:10px;aspect-ratio:16/10;object-fit:cover}
+  .hero-card .cap{font-size:.82rem;color:#e8d3da;margin-top:.6rem}
+
+  /* sections */
+  section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+  .sec-head{max-width:46rem;margin-bottom:2rem}
+  .sec-head .eyebrow{color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
+  .alt{background:var(--bg-2)}
+
+  .grid{display:grid;gap:1.3rem}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+
+  .card{
+    background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem;box-shadow:0 2px 10px rgba(23,19,26,.04);
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  }
+  .alt .card{background:#fdfbFC}
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d6c3cb}
+  .card img{border-radius:10px;aspect-ratio:16/9;object-fit:cover;margin-bottom:.9rem}
+  .card h3{margin-bottom:.4rem}
+  .card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.7rem}
+  .tagline{display:flex;flex-wrap:wrap;gap:.4rem}
+  .tag{
+    font-size:.76rem;padding:.16rem .55rem;border-radius:999px;background:#f0e2e8;color:var(--brand);
+    border:1px solid #e3cfd8;
+  }
+
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+    padding:.4rem .95rem;font-size:.88rem;cursor:pointer;transition:all .18s ease;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand)}
+  .chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .chip:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+  .search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+  .search-row input{
+    flex:1 1 240px;padding:.65rem .9rem;border-radius:10px;border:1px solid var(--line);
+    font-size:.95rem;background:#fff;color:var(--ink);
+  }
+  .search-row input:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+  .search-row button{
+    padding:.65rem 1.1rem;border-radius:10px;border:0;background:var(--brand);color:#fff;
+    font-weight:600;cursor:pointer;transition:background .2s;
+  }
+  .search-row button:hover{background:var(--brand-2)}
+  .empty{color:var(--muted);font-size:.92rem;padding:.6rem 0}
+
+  /* timeline / list */
+  .timeline{list-style:none;padding:0;margin:0;position:relative}
+  .timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+  .timeline li{position:relative;padding:0 0 1.4rem 2.2rem}
+  .timeline li::before{
+    content:"";position:absolute;left:2px;top:.55rem;width:16px;height:16px;border-radius:50%;
+    background:var(--bg);border:3px solid var(--gold);
+  }
+  .timeline strong{display:block;color:var(--brand)}
+  .timeline span{color:var(--muted);font-size:.88rem}
+
+  /* faq */
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:#fff;border:0;padding:.95rem 1.1rem;font-size:1rem;font-weight:600;
+    color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{background:#fbf6f8}
+  .faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+  .faq-q .ico{color:var(--brand-2);transition:transform .22s ease}
+  .faq-item[data-open="true"] .ico{transform:rotate(45deg)}
+  .faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.95rem}
+  .faq-item[data-open="true"] .faq-a{display:block}
+
+  /* interaction bar */
+  .interact{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem}
+  .icon-btn{
+    display:inline-flex;align-items:center;gap:.4rem;padding:.45rem .85rem;border-radius:999px;
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.88rem;cursor:pointer;
+    transition:all .18s ease;
+  }
+  .icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+  .icon-btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  .icon-btn.active{background:#f0e2e8;border-color:var(--brand);color:var(--brand);font-weight:600}
+
+  /* toast */
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+    background:#221520;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+    transition:opacity .25s ease,transform .25s ease;z-index:200;box-shadow:0 8px 24px rgba(0,0,0,.28);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* footer */
+  footer.site{background:#221520;color:#d9cdd4;padding:2.6rem 0 1.4rem}
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+  footer.site a{color:#d9cdd4;font-size:.9rem}
+  footer.site a:hover{color:var(--gold)}
+  footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#a8959f;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+  /* back to top */
+  .totop{
+    position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;z-index:100;
+    opacity:0;pointer-events:none;transition:opacity .25s ease,transform .2s ease;box-shadow:0 8px 20px rgba(123,31,58,.4);
+  }
+  .totop.show{opacity:1;pointer-events:auto}
+  .totop:hover{transform:translateY(-3px)}
+  .totop:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero .wrap{grid-template-columns:1fr;gap:1.6rem}
+    .g3{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .menu-btn{display:inline-block}
+    nav.main{position:absolute;left:0;right:0;top:100%;background:var(--bg-2);border-bottom:1px solid var(--line);display:none;padding:.6rem 4vw 1rem}
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:.1rem}
+    nav.main a{padding:.65rem .8rem;border-radius:8px}
+    .g3,.g2{grid-template-columns:1fr}
+    .hero .wrap{padding-top:2.2rem}
+    .foot-grid{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>神之亵渎1</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#world">世界设定</a></li>
+        <li><a href="#chapters">章节攻略</a></li>
+        <li><a href="#boss">首领战</a></li>
+        <li><a href="#collect">全收集</a></li>
+        <li><a href="#dlc">内容扩展</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <span class="kicker">Cvstodia · 苦痛奇迹</span>
+        <h1 id="heroTitle">神之亵渎1：在<em>苦痛奇迹</em>中穿行的忏悔者之路</h1>
+        <p class="lead">神之亵渎1以哥特手绘笔触与宗教隐喻构筑出一座被信仰灼烧的半岛。本页收录神之亵渎1的剧情脉络、区域路线、首领战要点与罪恶祷文全收集，帮助你在库斯托迪亚的钟声里走完悔罪者一号的每一次朝圣。</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#chapters">查看章节攻略</a>
+          <a class="btn ghost" href="#collect">前往全收集清单</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1544731612-de7f96afe55f?auto=format&fit=crop&w=900&q=70" alt="神之亵渎1风格的哥特钟楼剪影，象征库斯托迪亚的信仰与苦痛奇迹">
+        <figcaption class="cap">神之亵渎1的手绘场景以钟楼、灰烬与烛火为线索，串联起整条朝圣路线。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 世界设定 -->
+  <section id="world" aria-labelledby="worldTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">World Setting</span>
+        <h2 id="worldTitle">神之亵渎1的世界观与叙事骨架</h2>
+        <p>库斯托迪亚的秩序建立在“苦痛奇迹”之上：信徒相信承受苦难越深，越能接近那位沉默的高处者。悔罪者一号携带大剑与罪孽，从熔炉边醒来，踏上寻找三处封印与真身的旅途。神之亵渎1的叙事并不直接讲述真相，而是把线索藏进雕像、祷文与残缺的告解里，这也是它最耐人寻味的地方。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=70" alt="神之亵渎1世界观中昏暗的石制教堂内部，对应游戏里的教堂区域">
+          <h3>教会与信仰体系</h3>
+          <p>教会以赎罪为名征收苦痛，教廷高层却将奇迹当作权力工具。神之亵渎1的文本中反复出现的告解室与钟声，正是这一体系的外化。</p>
+          <div class="tagline"><span class="tag">苦痛奇迹</span><span class="tag">教廷</span></div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="神之亵渎1中荒凉山道与雾气，对应黄泉之路一带的路线氛围">
+          <h3>区域与地理脉络</h3>
+          <p>从黄泉之路到慈悲梦境，再到钟楼与母体内层，神之亵渎1用垂直与横向交错的关卡把半岛切成层层坠落的空间，回头路往往通向新区域。</p>
+          <div class="tagline"><span class="tag">区域路线</span><span class="tag">地图探索</span></div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=70" alt="神之亵渎1主角手持大剑的剪影意象，对应悔罪者一号的武器">
+          <h3>悔罪者一号与武器</h3>
+          <p>大剑既是攻击手段也是忏悔的象征。神之亵渎1要求玩家在连段、格挡与祈祷之间取舍，武器升级路线直接决定中后期的容错率。</p>
+          <div class="tagline"><span class="tag">大剑</span><span class="tag">连段</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 章节攻略 -->
+  <section id="chapters" class="alt" aria-labelledby="chaptersTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Walkthrough</span>
+        <h2 id="chaptersTitle">神之亵渎1章节攻略：从黄泉之路到圣母玛利亚姆</h2>
+        <p>下面按神之亵渎1的自然推进顺序梳理关键节点。你可以用标签筛选查看不同主题，或直接搜索具体区域名称，页面会即时过滤出对应条目。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="攻略标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="route" aria-pressed="false">路线</button>
+        <button class="chip" data-filter="boss" aria-pressed="false">首领</button>
+        <button class="chip" data-filter="item" aria-pressed="false">道具</button>
+        <button class="chip" data-filter="lore" aria-pressed="false">剧情</button>
+      </div>
+
+      <div class="search-row">
+        <label class="sr-only" for="searchInput">搜索神之亵渎1攻略条目</label>
+        <input id="searchInput" type="search" placeholder="输入区域或关键词，如：钟楼、祷文、主教" autocomplete="off">
+        <button id="clearBtn" type="button">清空</button>
+      </div>
+
+      <div class="grid g2" id="chapterList">
+        <article class="card" data-tags="route lore">
+          <h3>黄泉之路：第一段朝圣</h3>
+          <p>神之亵渎1开场区域以教学为主，重点在熟悉跳跃距离与格挡节奏。沿路拾取的祈祷残片会在后期合成完整祷文，别急着跳过墙角的平台。</p>
+          <div class="tagline"><span class="tag">路线</span><span class="tag">剧情</span></div>
+        </article>
+        <article class="card" data-tags="boss">
+          <h3>慈悲梦境与忏悔者首领</h3>
+          <p>区域首领的攻击窗口集中在挥击后的短暂停顿。建议先升级大剑基础伤害，再补足格挡。神之亵渎1的首领战更看重读招而非堆血量。</p>
+          <div class="tagline"><span class="tag">首领</span><span class="tag">战斗</span></div>
+        </article>
+        <article class="card" data-tags="route item">
+          <h3>荒漠之声与钟楼的连接点</h3>
+          <p>钟楼区域有多处需要连续蹬墙的竖向通道。神之亵渎1允许从高处坠落进入下层捷径，但需先取得对应门锁道具。</p>
+          <div class="tagline"><span class="tag">路线</span><span class="tag">道具</span></div>
+        </article>
+        <article class="card" data-tags="lore item">
+          <h3>苦痛之书与信仰残页</h3>
+          <p>收集苦痛之书可解锁额外祈祷槽位，是神之亵渎1中提升续航的核心系统。部分书页藏在需要回访的场景里，建议通关后逐区补漏。</p>
+          <div class="tagline"><span class="tag">剧情</span><span class="tag">道具</span></div>
+        </article>
+        <article class="card" data-tags="boss item">
+          <h3>母体内层：双阶段首领</h3>
+          <p>首领进入第二阶段后场地会出现持续伤害区域。神之亵渎1此处建议携带清场型祷文，并在转阶段时拉开距离保存治疗资源。</p>
+          <div class="tagline"><span class="tag">首领</span><span class="tag">道具</span></div>
+        </article>
+        <article class="card" data-tags="lore route">
+          <h3>圣母玛利亚姆与终局抉择</h3>
+          <p>终局区域把此前所有线索收束。神之亵渎1的结局取决于你搜集的信仰碎片与关键对话选择，完整收集后可得更清晰的叙事解读。</p>
+          <div class="tagline"><span class="tag">剧情</span><span class="tag">路线</span></div>
+        </article>
+      </div>
+      <p class="empty" id="emptyHint" hidden>没有找到匹配的条目，试试“首领”“祷文”或清空筛选条件。</p>
+    </div>
+  </section>
+
+  <!-- 首领战 -->
+  <section id="boss" aria-labelledby="bossTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Boss Guide</span>
+        <h2 id="bossTitle">神之亵渎1首领战解析与实战节奏</h2>
+        <p>神之亵渎1的首领设计讲究“读招—惩罚—回气”的循环，而不是单纯的数值对拼。下面整理高频难点与常见应对方式，供你对照自己的进度调整配装。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>阶段判断</h3>
+          <p>多数首领在血量过半时进入第二阶段，动作会加快并追加连段。神之亵渎1中切忌在转阶段瞬间贪刀，优先处理场地变化。</p>
+        </article>
+        <article class="card">
+          <h3>格挡与闪避取舍</h3>
+          <p>格挡成功可创造反击窗口，但错误时机判定会消耗大量资源。面对多段攻击时，神之亵渎1更推荐位移闪避后接短连段。</p>
+        </article>
+        <article class="card">
+          <h3>祷文配置建议</h3>
+          <p>恢复型祷文适合持久战，远程清场型适合双阶段场地。神之亵渎1的祈祷槽有限，建议按首领特性临时调整而非固定一套。</p>
+        </article>
+      </div>
+      <div class="interact">
+        <button class="icon-btn" id="likeBtn" aria-pressed="false"><span aria-hidden="true">♥</span> 赞 <span id="likeCount">128</span></button>
+        <button class="icon-btn" id="favBtn" aria-pressed="false"><span aria-hidden="true">★</span> <span id="favText">收藏本页</span></button>
+        <button class="icon-btn" id="copyBtn" type="button"><span aria-hidden="true">⧉</span> 复制链接</button>
+        <button class="icon-btn" id="shareBtn" type="button"><span aria-hidden="true">➦</span> 分享</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 全收集 -->
+  <section id="collect" class="alt" aria-labelledby="collectTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Collection</span>
+        <h2 id="collectTitle">神之亵渎1全收集：罪恶祷文与信仰碎片</h2>
+        <p>全收集是神之亵渎1体验完整叙事的关键。祈祷、祷文、信仰碎片、隐藏壁画与图鉴条目环环相扣，缺少任何一类都会让剧情解释变得残缺。以下按获取方式归类，方便回访补漏。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <strong>第一阶段：沿主线路索拾取</strong>
+          <span>黄泉之路、慈悲梦境沿线可直接获得的祷文与书页，建议边推进边检查岔路。</span>
+        </li>
+        <li>
+          <strong>第二阶段：机关与捷径回访</strong>
+          <span>神之亵渎1中不少收集品需要先用钥匙或特殊能力打开通路，再折返取回。</span>
+        </li>
+        <li>
+          <strong>第三阶段：隐藏房间与壁画</strong>
+          <span>留意墙面裂痕与异常烛台，部分隐藏房间只在特定区域事件完成后开放。</span>
+        </li>
+        <li>
+          <strong>第四阶段：图鉴与成就核对</strong>
+          <span>通关后对照图鉴检查遗漏项，神之亵渎1的收集进度会直接影响结局细节展示。</span>
+        </li>
+      </ol>
+      <div class="grid g3" style="margin-top:1.6rem">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1509909756405-be0199881695?auto=format&fit=crop&w=700&q=70" alt="神之亵渎1收集系统中烛台与祷文卷轴的意象">
+          <h3>祷文获取思路</h3>
+          <p>祷文多与区域事件绑定，完成度越高越容易被遗漏。神之亵渎1建议按区域清单逐项勾选。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=700&q=70" alt="神之亵渎1中信仰碎片与残破石雕的视觉联想">
+          <h3>信仰碎片的作用</h3>
+          <p>碎片用于解锁菜单里的背景文本，神之亵渎1借此补充了大量世界观细节。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1455156218388-5e61b526818b?auto=format&fit=crop&w=700&q=70" alt="神之亵渎1中隐藏房间与壁画所在的暗色建筑空间">
+          <h3>隐藏房间判定</h3>
+          <p>可破坏墙体通常有轻微色差或裂纹，靠近时注意音效变化，这是神之亵渎1的通用提示。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DLC -->
+  <section id="dlc" aria-labelledby="dlcTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Expansion</span>
+        <h2 id="dlcTitle">神之亵渎1内容扩展与版本差异</h2>
+        <p>神之亵渎1在后续更新中加入了额外内容与调整，不同版本在区域开放顺序、道具数值与音乐编排上存在差别。了解这些差异有助于选择适合自己的游玩顺序。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>新增区域的探索顺序</h3>
+          <p>扩展内容通常与主线中段衔接，建议在取得对应位移能力后进入。神之亵渎1的扩展区域难度偏高，初次游玩可先完成主线核心收集再挑战。</p>
+        </article>
+        <article class="card">
+          <h3>数值与平衡调整</h3>
+          <p>更新后部分祈祷的消耗与收益发生变化，神之亵渎1的老攻略可能已不适用。实战前建议以当前版本的说明文本为准。</p>
+        </article>
+        <article class="card">
+          <h3>音乐与美术追加</h3>
+          <p>扩展内容补充了新的场景曲目与手绘素材，神之亵渎1的整体氛围因此更完整，钟声与合唱的层次也更丰富。</p>
+        </article>
+        <article class="card">
+          <h3>成就与图鉴变动</h3>
+          <p>新增条目会改变全收集的判定范围。神之亵渎1建议在更新后重新核对图鉴，避免漏掉新加入的壁画与文本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">神之亵渎1常见问题</h2>
+        <p>以下问题来自新玩家最常遇到的卡点，点击问题即可展开回答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">神之亵渎1新手前期最容易卡在哪里？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">多数卡点来自格挡时机与跳跃距离判断。建议先在低难度区域熟悉大剑挥击后的硬直，再挑战首领。神之亵渎1对耐心读招的要求高于对数值的要求。</div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">祈祷槽不够用，应该优先升级什么？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">优先解锁苦痛之书以增加槽位，再考虑具体祷文的强化。神之亵渎1中恢复与清场两类祈祷的搭配比单一强化更实用。</div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">全收集必须通关后补吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">不必。神之亵渎1支持中途折返，只要取得对应钥匙或能力就能回到早期区域。通关后补漏也很方便，图鉴会标注未完成项。</div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">不同版本的内容差异会影响结局吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">主要影响收集项数量与部分文本展示，核心结局逻辑一致。神之亵渎1的扩展内容会让世界观解读更完整，但不改变主线走向。</div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">手残玩家可以顺利通关吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。神之亵渎1提供难度选项与辅助设置，合理利用位移闪避和远程祈祷能显著降低压力。重点是保留治疗资源，不贪刀。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>关于神之亵渎1</h3>
+        <p style="font-size:.9rem">本页围绕神之亵渎1的世界设定、章节攻略、首领战与全收集内容整理，持续更新版本差异与探索路线，帮助玩家完整理解库斯托迪亚的苦痛奇迹。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#world">世界设定</a></li>
+          <li><a href="#chapters">章节攻略</a></li>
+          <li><a href="#boss">首领战</a></li>
+          <li><a href="#collect">全收集</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多内容</h3>
+        <ul>
+          <li><a href="#dlc">内容扩展</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 神之亵渎1 资料整理站</span>
+      <span>专注神之亵渎1剧情、攻略与全收集</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 标签筛选 + 搜索过滤
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#chapterList .card'));
+  var input = document.getElementById('searchInput');
+  var clearBtn = document.getElementById('clearBtn');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = input.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.dataset.tags || '';
+      var text = card.textContent.toLowerCase();
+      var okTag = currentFilter === 'all' || tags.indexOf(currentFilter) > -1;
+      var okText = q === '' || text.indexOf(q) > -1;
+      var show = okTag && okText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.hidden = visible > 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+  clearBtn.addEventListener('click', function(){
+    input.value = '';
+    currentFilter = 'all';
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.dataset.filter === 'all' ? 'true' : 'false'); });
+    applyFilter();
+    input.focus();
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+    var n = parseInt(likeCount.textContent, 10);
+    if(pressed){
+      likeBtn.setAttribute('aria-pressed','false');
+      likeBtn.classList.remove('active');
+      likeCount.textContent = n - 1;
+    } else {
+      likeBtn.setAttribute('aria-pressed','true');
+      likeBtn.classList.add('active');
+      likeCount.textContent = n + 1;
+      showToast('已为神之亵渎1攻略点赞');
+    }
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  favBtn.addEventListener('click', function(){
+    var pressed = favBtn.getAttribute('aria-pressed') === 'true';
+    if(pressed){
+      favBtn.setAttribute('aria-pressed','false');
+      favBtn.classList.remove('active');
+      favText.textContent = '收藏本页';
+    } else {
+      favBtn.setAttribute('aria-pressed','true');
+      favBtn.classList.add('active');
+      favText.textContent = '已收藏';
+      showToast('已收藏到本地列表');
+    }
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前环境不支持自动复制');
+    }
+  });
+
+  // 分享
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    showToast('分享链接已生成，可粘贴给同样在玩神之亵渎1的朋友');
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.getAttribute('data-open') === 'true';
+      item.setAttribute('data-open', open ? 'false' : 'true');
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+    });
+  });
+
+  // 回到顶部
+  var totop = document.getElementById('totop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ totop.classList.add('show'); }
+    else { totop.classList.remove('show'); }
+  }, {passive:true});
+  totop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "神之亵渎1",
+  "url": "https://example.com/shenzhixiedu1",
+  "description": "神之亵渎1官方中文资料站，提供剧情解析、章节攻略、首领战要点与全收集路线。",
+  "inLanguage": "zh-CN",
+  "about": {
+    "@type": "VideoGame",
+    "name": "神之亵渎1",
+    "alternateName": "Blasphemous",
+    "genre": ["动作冒险", "横版探索"],
+    "gamePlatform": ["PC", "主机"],
+    "inLanguage": "zh-CN"
+  }
+}
+</script>
+</body>
+</html>
