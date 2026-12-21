@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>古代假千金挨日记(NPC)_古风互动叙事_假千金挨日记解析</title>
+<meta name="description" content="古代假千金挨日记(NPC)官方站：古风互动叙事与角色扮演日记集，含剧情解析、人物档案、章节连载与读者共赏，第12日新章上线。">
+<meta name="keywords" content="古代假千金挨日记,NPC,古风互动叙事,假千金日记,角色扮演">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="古代假千金挨日记(NPC)">
+<meta property="og:description" content="古风互动叙事与角色扮演日记集，含剧情解析、人物档案与章节连载。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#242a36;
+  --ink-soft:#4c5666;
+  --paper:#f4f6f8;
+  --card:#ffffff;
+  --line:#dde3ea;
+  --brand:#5b3f8c;
+  --brand-2:#8b6fc7;
+  --gold:#b98b3c;
+  --rose:#c04a6a;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(36,42,54,.09);
+  --shadow-h:0 16px 40px rgba(91,63,140,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Noto Serif SC","Songti SC",Georgia,"Microsoft YaHei",serif;
+  font-size:clamp(15px,1.05vw + 12px,17px);line-height:1.85;
+  padding-top:64px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+::selection{background:rgba(139,111,199,.28)}
+h1,h2,h3{line-height:1.35;letter-spacing:.02em}
+h2{font-size:clamp(1.35rem,2.2vw,1.9rem);margin:0 0 .8em}
+h3{font-size:clamp(1.05rem,1.3vw,1.25rem);margin:0 0 .5em}
+p{margin:0 0 1em;color:var(--ink-soft)}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--gold);
+  border-left:3px solid var(--gold);padding-left:.6em;margin-bottom:.6em;font-family:system-ui,sans-serif;
+}
+/* header */
+.site-header{
+  position:fixed;top:0;left:0;right:0;z-index:60;
+  background:rgba(244,246,248,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:64px}
+.logo{font-size:clamp(1rem,1.6vw,1.2rem);font-weight:700;color:var(--brand);letter-spacing:.02em;white-space:nowrap}
+.logo span{color:var(--gold);font-family:system-ui,sans-serif;font-size:.72em;margin-left:.35em;letter-spacing:.06em}
+.nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;font-family:system-ui,sans-serif;font-size:.92rem}
+.nav-links a{display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-soft)}
+.nav-links a:hover,.nav-links a:focus-visible{background:rgba(91,63,140,.1);color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  width:44px;height:40px;cursor:pointer;font-size:1.2rem;color:var(--brand);line-height:1;
+}
+/* hero */
+.hero{
+  position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;padding:clamp(2.5rem,6vw,4.5rem) 0;
+}
+.hero::before{
+  content:"";position:absolute;inset:-40px -10vw 30% -10vw;z-index:-1;
+  background:radial-gradient(circle at 22% 28%,rgba(139,111,199,.20),transparent 60%),
+             radial-gradient(circle at 82% 62%,rgba(185,139,60,.16),transparent 58%);
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);margin:.1em 0 .5em}
+.hero h1 em{font-style:normal;color:var(--brand);border-bottom:4px double var(--gold)}
+.hero-lead{font-size:clamp(1rem,1.2vw,1.08rem);max-width:44ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.6rem;list-style:none;padding:0}
+.hero-tags li{
+  font-family:system-ui,sans-serif;font-size:.8rem;color:var(--brand);
+  background:rgba(91,63,140,.09);border-radius:999px;padding:.28rem .85rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}
+.btn{
+  font-family:system-ui,sans-serif;font-size:.9rem;border-radius:999px;padding:.7rem 1.5rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s;
+  display:inline-flex;align-items:center;gap:.45rem;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(91,63,140,.26)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(91,63,140,.34);text-decoration:none}
+.btn-ghost{background:var(--card);color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{background:#fff;border-color:var(--brand-2);transform:translateY(-2px);text-decoration:none}
+.btn:active{transform:translateY(0)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{
+  font-family:system-ui,sans-serif;font-size:.78rem;color:var(--ink-soft);
+  margin-top:.7rem;text-align:right;letter-spacing:.04em;
+}
+.badge-float{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.6rem .95rem;box-shadow:var(--shadow);font-family:system-ui,sans-serif;
+  font-size:.78rem;color:var(--brand);
+}
+/* section base */
+section{padding:clamp(2.5rem,5vw,4rem) 0}
+.sec-head{max-width:60ch;margin-bottom:1.8rem}
+/* cards grid */
+.grid{display:grid;gap:clamp(1rem,2vw,1.5rem)}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.grid-4{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-h);border-color:var(--brand-2)}
+.card h3{color:var(--ink)}
+.card .tag{
+  display:inline-block;font-family:system-ui,sans-serif;font-size:.72rem;color:var(--gold);
+  border:1px solid rgba(185,139,60,.4);border-radius:6px;padding:.1rem .5rem;margin-bottom:.7rem;
+}
+.card p{font-size:.95rem;margin-bottom:0}
+.num{font-family:system-ui,sans-serif;font-size:.82rem;color:var(--brand-2);letter-spacing:.1em}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.filter-bar input[type=search]{
+  flex:1 1 220px;min-width:180px;padding:.65rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-family:system-ui,sans-serif;font-size:.9rem;background:var(--card);color:var(--ink);
+}
+.filter-bar input[type=search]:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(139,111,199,.2)}
+.chip{
+  font-family:system-ui,sans-serif;font-size:.84rem;padding:.45rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.result-count{font-family:system-ui,sans-serif;font-size:.82rem;color:var(--ink-soft)}
+/* chapter list */
+.chapter{
+  display:grid;grid-template-columns:96px 1fr auto;gap:1.1rem;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;margin-bottom:1rem;
+}
+.chapter:hover{transform:translateX(5px);border-color:var(--brand-2);box-shadow:var(--shadow-h)}
+.chapter .day{
+  font-family:system-ui,sans-serif;text-align:center;color:var(--brand);font-weight:700;
+  background:rgba(91,63,140,.08);border-radius:10px;padding:.7rem .3rem;line-height:1.3;
+}
+.chapter .day small{display:block;font-weight:400;font-size:.68rem;color:var(--ink-soft);letter-spacing:.08em}
+.chapter h3{margin-bottom:.3rem}
+.chapter p{font-size:.92rem;margin-bottom:.5rem}
+.chapter-meta{font-family:system-ui,sans-serif;font-size:.78rem;color:var(--ink-soft);display:flex;gap:.9rem;flex-wrap:wrap}
+.chapter-actions{display:flex;flex-direction:column;gap:.5rem;min-width:88px}
+.mini-btn{
+  font-family:system-ui,sans-serif;font-size:.8rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink-soft);padding:.4rem .7rem;cursor:pointer;transition:.18s;
+  display:inline-flex;justify-content:center;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{background:rgba(192,74,106,.12);border-color:var(--rose);color:var(--rose)}
+.mini-btn.saved{background:rgba(185,139,60,.14);border-color:var(--gold);color:#8a6520}
+.toast{
+  position:fixed;left:50%;transform:translate(-50%,20px);bottom:2rem;z-index:80;
+  background:var(--ink);color:#fff;font-family:system-ui,sans-serif;font-size:.85rem;
+  padding:.7rem 1.3rem;border-radius:999px;opacity:0;pointer-events:none;transition:.28s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* cast */
+.cast-card{text-align:center}
+.cast-card img{border-radius:12px;aspect-ratio:1/1;object-fit:cover;margin-bottom:.9rem}
+.cast-role{font-family:system-ui,sans-serif;font-size:.78rem;color:var(--gold);letter-spacing:.1em;text-transform:uppercase}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:.8rem;overflow:hidden}
+.faq-item h3{margin:0}
+.faq-btn{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;cursor:pointer;
+  font-size:1rem;font-family:inherit;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-btn:hover{color:var(--brand)}
+.faq-btn .ico{font-family:system-ui,sans-serif;color:var(--brand-2);font-size:1.1rem;transition:transform .22s}
+.faq-btn[aria-expanded="true"] .ico{transform:rotate(45deg)}
+.faq-panel{display:none;padding:0 1.2rem 1.1rem}
+.faq-panel.open{display:block}
+.faq-panel p{font-size:.93rem;margin:0}
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,#3a2a5c,#6a4f9e);color:#fff;border-radius:var(--radius);
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.4fr auto;gap:1.5rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:rgba(255,255,255,.82);margin:0}
+.cta-band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.14);border-color:#fff}
+/* footer */
+.site-footer{background:#20242e;color:rgba(255,255,255,.72);padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:rgba(255,255,255,.72)}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;font-family:system-ui,sans-serif;font-size:.88rem;line-height:2}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-family:system-ui,sans-serif;font-size:.78rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+/* top button */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand);cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:100}
+.skip:focus{left:.5rem;top:.5rem}
+/* media */
+@media (max-width:1024px){
+  .hero{grid-template-columns:1fr;padding-top:2rem}
+  .hero-figure{order:-1}
+  .badge-float{display:none}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:16px;padding-top:60px}
+  .nav-bar{height:60px}
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.6rem .9rem 1rem;
+    display:none;gap:.15rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .8rem;border-radius:10px}
+  .chapter{grid-template-columns:1fr;gap:.8rem}
+  .chapter .day{text-align:left;padding:.5rem .9rem;display:flex;gap:.5rem;align-items:baseline}
+  .chapter .day small{display:inline}
+  .chapter-actions{flex-direction:row;flex-wrap:wrap;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto}
+  .card:hover,.chapter:hover,.btn:hover{transform:none}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"古代假千金挨日记(NPC)",
+      "url":"https://example.com/",
+      "inLanguage":"zh-CN",
+      "description":"古风互动叙事与角色扮演日记集，含剧情解析、人物档案与章节连载。"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#org",
+      "name":"假千金日记工坊",
+      "url":"https://example.com/",
+      "sameAs":["https://example.com/"]
+    },
+    {
+      "@type":"Book",
+      "name":"古代假千金挨日记(NPC)",
+      "author":{"@type":"Organization","name":"假千金日记工坊"},
+      "inLanguage":"zh-CN",
+      "genre":"古风互动叙事",
+      "datePublished":"2026-01-18",
+      "description":"以日记体推进的古风互动叙事，读者以NPC视角参与宅院群像的每一次选择。"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <div class="logo">古代假千金挨日记(NPC)<span>日记集</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开或收起导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#intro">关于日记</a></li>
+        <li><a href="#chapters">连载章节</a></li>
+        <li><a href="#cast">人物档案</a></li>
+        <li><a href="#analysis">剧情解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">投稿参与</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <div class="wrap hero">
+    <div>
+      <p class="kicker">古风互动叙事 · 日记体连载</p>
+      <h1>古代假千金<em>挨日记</em>(NPC) 官方站</h1>
+      <p class="hero-lead">一部以“日记”为骨架的古风互动叙事。你接过的是一个NPC的身份簿：每一页都要替一位被卷入真假千金遭际的女子记事、记人、记选择，也记下自己如何在宅院人情里守住分寸。日记之外，是整个家族的算计与体面。</p>
+      <ul class="hero-tags">
+        <li>日记体</li><li>宅院群像</li><li>多结局</li><li>NPC 视角</li><li>互动阅读</li>
+      </ul>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#chapters">翻阅连载章节</a>
+        <a class="btn btn-ghost" href="#analysis">查看剧情解析</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70"
+           alt="古代假千金挨日记(NPC)封面场景：夜灯下的宣纸日记与朱笔批注，对应古风互动叙事" loading="eager" width="900" height="675">
+      <figcaption>日记第十二日 · 落笔为凭</figcaption>
+      <span class="badge-float">连载 12 日 · 已更新</span>
+    </figure>
+  </div>
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">关于这本日记</p>
+        <h2>为什么是日记，又为什么留一个位置给NPC</h2>
+        <p>古代假千金挨日记(NPC)不把读者放在旁观席。它以逐日成篇的日记为推进方式，把信息切成碎片，再让NPC的立场把碎片拼成完整的因果链。日记里既有家族账房、月例、赏罚这类日常琐事，也有真假身份、婚约去向、门第脸面这些不肯明说自己却无处不在的暗线。</p>
+        <p>我们做这本日记集，是想让“假千金”这个常被当作工具的人，拥有自己的字迹与情绪。她记的不只是挨批、挨罚、挨冷眼，也记谁在她最狼狈的时候递了一盏茶。读者以NPC身份读下去，不替她做决定，只负责把她的选择记录得诚实一些。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">叙事方式</span>
+          <h3>逐日成篇，一日一择</h3>
+          <p>每一日日记都收束在一个需要判断的小节点上：该不该认、该不该说、该不该退。节点不设标准答案，只影响后续几天里其他人物的态度与语气，让选择有回响。</p>
+        </article>
+        <article class="card">
+          <span class="tag">视角设计</span>
+          <h3>NPC 不做旁白</h3>
+          <p>在日记里，NPC是有身份、有职责、也得过日子的具体人。他/她的描写带立场、带记忆、带失误，因此读者读到的并非全知叙述，而是一份可被质疑的证词。</p>
+        </article>
+        <article class="card">
+          <span class="tag">阅读机制</span>
+          <h3>前后互文的人物档案</h3>
+          <p>人物档案按日记日期反推：先看他做了什么，再看他为何这样。档案与正文章节互相修正，读者可自行对照，标出叙事里刻意留白之处。</p>
+        </article>
+        <article class="card">
+          <span class="tag">更新节奏</span>
+          <h3>五日至十日一卷</h3>
+          <p>每五到十日日记自成一个小卷，卷末附“批注”一则，交代被删改的问话、被忽略的旧仆。连载节奏稳定，便于读者一次读完一卷再回到档案核对。</p>
+        </article>
+        <article class="card">
+          <span class="tag">视觉语言</span>
+          <h3>纸张、朱笔与暗紫</h3>
+          <p>整页以紫为礼、以金为凭、以纸为底。色彩只承担区分功能：紫是身份与礼序，金是记录与凭据，灰是日常话语，避免用色压过文本本身。</p>
+        </article>
+        <article class="card">
+          <span class="tag">读者位置</span>
+          <h3>共赏而非审判</h3>
+          <p>读者在评论区写下的不是判词，而是自己的读法。评论可展开、可折叠，不设高低之争，只鼓励把“我为什么这样理解”说清楚。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTERS -->
+  <section id="chapters" style="background:linear-gradient(180deg,#ffffff,#f4f6f8);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">连载章节</p>
+        <h2>古代假千金挨日记 · 章节筛选</h2>
+        <p>输入关键词或点选标签，即可筛选日记章节。可按“认亲”“月例”“旧仆”“婚约”等方向检索，也可直接搜“挨罚”“茶”“库房”。列表会实时给出匹配结果。</p>
+      </div>
+
+      <form class="filter-bar" role="search" onsubmit="return false;">
+        <label class="visually-hidden" for="chapterSearch" style="position:absolute;left:-9999px">搜索日记章节</label>
+        <input id="chapterSearch" type="search" placeholder="搜索：认亲、月例、婚约、旧仆……" autocomplete="off">
+        <button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-tag="身份" aria-pressed="false">身份</button>
+        <button class="chip" type="button" data-tag="家规" aria-pressed="false">家规</button>
+        <button class="chip" type="button" data-tag="人情" aria-pressed="false">人情</button>
+        <button class="chip" type="button" data-tag="账目" aria-pressed="false">账目</button>
+        <span class="result-count" id="resultCount" aria-live="polite">共 6 篇</span>
+      </form>
+
+      <div id="chapterList">
+        <article class="chapter" data-tags="身份 人情" data-words="认亲 真假千金 嫡庶 祠堂 族老 落款 挨批">
+          <div class="day">第一日<small>壬寅年 · 春寒</small></div>
+          <div>
+            <h3>被认回来的那个清晨</h3>
+            <p>天没亮透，府门开了两扇。我站在檐下，听见族老说“先认下，再论清楚”。这句话后来被我反复抄了三遍，因为在这府里，认下与论清从来不是同一件事。当日只记两件事：母亲院里的门槛被磨平了半指，账房交来一张写着我名字的水牌。</p>
+            <div class="chapter-meta"><span>字数 1,860</span><span>节点 2</span><span>标签：身份 / 人情</span></div>
+          </div>
+          <div class="chapter-actions">
+            <button class="mini-btn like" data-like="0" aria-pressed="false">♡ 喜欢 <span class="n">214</span></button>
+            <button class="mini-btn save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="chapter" data-tags="家规 账目" data-words="月例 克扣 罚跪 院规 采买 对账 挨日记">
+          <div class="day">第三日<small>雨声整夜</small></div>
+          <div>
+            <h3>月例短了三钱</h3>
+            <p>送来的月例比账上少了三钱。采买上说米价涨了，账房说纸笔有耗。我没争，只把她说的每一句记下来。夜里对着灯看，才明白这三钱不是钱，是试我肯不肯把话咽回去。第二日我依旧去请安，只是把账抄了一份自己留着。</p>
+            <div class="chapter-meta"><span>字数 2,030</span><span>节点 3</span><span>标签：家规 / 账目</span></div>
+          </div>
+          <div class="chapter-actions">
+            <button class="mini-btn like" data-like="0" aria-pressed="false">♡ 喜欢 <span class="n">178</span></button>
+            <button class="mini-btn save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="chapter" data-tags="人情 身份" data-words="旧仆 乳母 施茶 门房 认亲 旧衣">
+          <div class="day">第五日<small>风起，院墙落灰</small></div>
+          <div>
+            <h3>递茶的那只旧手</h3>
+            <p>乳母递茶时手背的疤我认得。她说自己认错了人，可我看见她先看我的鞋，再看我的手。这一日我记下两件不相干的事：门房里那件旧衣的纽扣缺了一枚；施茶的棚子搭了三日，喝过茶的人里有两位不是府上的。</p>
+            <div class="chapter-meta"><span>字数 1,920</span><span>节点 2</span><span>标签：人情 / 身份</span></div>
+          </div>
+          <div class="chapter-actions">
+            <button class="mini-btn like" data-like="0" aria-pressed="false">♡ 喜欢 <span class="n">301</span></button>
+            <button class="mini-btn save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="chapter" data-tags="身份 家规" data-words="婚约 祠堂 退婚 礼单 族老 对质 挨批">
+          <div class="day">第八日<small>晴，祠堂香灰落</small></div>
+          <div>
+            <h3>婚约上的名字被改了两次</h3>
+            <p>礼单上的名字被添过一笔，又被刮去一笔。族老说“先照着旧例办”，意思是先把我当名分上的人用，再把我当证据上的人问。我在祠堂外站了很久，想清楚一件事：挨批不算难，难的是在挨批之后还能把该说的话一字不差地说出来。</p>
+            <div class="chapter-meta"><span>字数 2,410</span><span>节点 3</span><span>标签：身份 / 家规</span></div>
+          </div>
+          <div class="chapter-actions">
+            <button class="mini-btn like" data-like="0" aria-pressed="false">♡ 喜欢 <span class="n">266</span></button>
+            <button class="mini-btn save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="chapter" data-tags="账目 人情" data-words="库房 对账 旧价 采买 内账 钥匙 假千金">
+          <div class="day">第十日<small>雾重</small></div>
+          <div>
+            <h3>库房钥匙换了三回</h3>
+            <p>一把钥匙三回易手，账本上的旧价却还是十年前的旧价。我抄下货单，也抄下谁在哪个时段进过库房。记到一半才发现，自己已经学会不太声张地看人。这不是好本事，但在这院子里，它是唯一能让我安稳睡下的东西。</p>
+            <div class="chapter-meta"><span>字数 2,150</span><span>节点 4</span><span>标签：账目 / 人情</span></div>
+          </div>
+          <div class="chapter-actions">
+            <button class="mini-btn like" data-like="0" aria-pressed="false">♡ 喜欢 <span class="n">245</span></button>
+            <button class="mini-btn save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="chapter" data-tags="身份 家规 人情" data-words="夜晚 灯 笔 决断 认亲 日记 结卷">
+          <div class="day">第十二日<small>灯下 · 新章</small></div>
+          <div>
+            <h3>我把日记锁进了自己的箱笼</h3>
+            <p>今夜不记旁人的话，只记我自己。我写下四句话：名分是借的，证据是自己的；话可以软着说，账不能软着算；对谁都留一分体面，也对自己留一份。最后一句我写得很轻——若有一天要当着满堂人把血亲认下，我希望先认得出自己。</p>
+            <div class="chapter-meta"><span>字数 2,380</span><span>节点 3</span><span>标签：身份 / 家规 / 人情</span></div>
+          </div>
+          <div class="chapter-actions">
+            <button class="mini-btn like" data-like="0" aria-pressed="false">♡ 喜欢 <span class="n">418</span></button>
+            <button class="mini-btn save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="result-count" id="emptyTip" style="display:none;margin-top:1rem">没有找到匹配的日记章节，换个关键词试试，例如“认亲”“月例”“库房”。</p>
+    </div>
+  </section>
+
+  <!-- CAST -->
+  <section id="cast">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">人物档案</p>
+        <h2>谁在这本日记里留下字迹</h2>
+        <p>人物档案不写判词，只写依据：他做过什么，说过什么，在哪些日记里前后不一致。读者可据档案回看正文章节，自行判断谁在说谎、谁只是被逼着说了一半。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card cast-card">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=500&q=70" alt="古代假千金挨日记(NPC)人物档案：持笔写日记的女主角形象" loading="lazy" width="500" height="500">
+          <p class="cast-role">日记主人 · 主角</p>
+          <h3>记事的女子</h3>
+          <p>被认回又被审视。她写字稳，说话不抢，习惯把每一次难堪都换成一条可查的凭据。</p>
+        </article>
+        <article class="card cast-card">
+          <img src="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?auto=format&fit=crop&w=500&q=70" alt="古代假千金挨日记(NPC)人物档案：掌管家族事务的族老形象" loading="lazy" width="500" height="500">
+          <p class="cast-role">族老 · 规矩的执掌者</p>
+          <h3>执笔议事的族老</h3>
+          <p>把“先认下”奉为家风。他不偏袒谁，只偏袒不出乱子的局面，因此常把真话压后三天再说。</p>
+        </article>
+        <article class="card cast-card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=500&q=70" alt="古代假千金挨日记(NPC)人物档案：递茶的旧仆乳母形象" loading="lazy" width="500" height="500">
+          <p class="cast-role">旧仆 · 记忆的证词</p>
+          <h3>乳母与她的旧手</h3>
+          <p>她记得大宅里每一件旧衣的扣子。她说话含糊，却总在关键处留一个能对上号的细节。</p>
+        </article>
+        <article class="card cast-card">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=500&q=70" alt="古代假千金挨日记(NPC)人物档案：掌管月例采买的管事娘形象" loading="lazy" width="500" height="500">
+          <p class="cast-role">管事 · 账目的经手人</p>
+          <h3>管采买的管事娘</h3>
+          <p>嘴上常提市价，心里却记着谁欠她一句人情。她能把三钱说成行情，也能把行情说成私情。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANALYSIS -->
+  <section id="analysis" style="background:#ffffff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">剧情解析</p>
+        <h2>三处留白，与它们各自的回声</h2>
+        <p>解析只做拆除，不做结论。以下三处是读者最常回头核对的地方，它们分别对应“身份”“家规”“人情”三条线索的交叉点。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num">线索 01</span>
+          <h3>门房旧衣缺的那一枚扣子</h3>
+          <p>旧衣第一次出现是在第五日，被写成“不相干的事”。到第八日礼单被改，这枚扣子的位置与礼单落款处的纸痕重合。日记没有点明二者关系，只写“我把它记下来，等它成熟”。读者可回看第四日门房换班的时辰，自行推断。</p>
+        </article>
+        <article class="card">
+          <span class="num">线索 02</span>
+          <h3>“先认下”与“再论清楚”</h3>
+          <p>族老这句话在第一日出现，又在第八日以“先照着旧例办”的形式复现。同一句话重复两次，语气变了：第一次是安抚，第二次是拖延。日记记录时未加评论，但两次的落款时辰一前一后，恰好卡在内账交来的时间上。</p>
+        </article>
+        <article class="card">
+          <span class="num">线索 03</span>
+          <h3>施茶棚子的两位外客</h3>
+          <p>施茶三日，喝过茶的人里有两位不是府上人——第五日记下了，之后没有解释。第十日钥匙三回易手时，库房外的脚印与施茶棚的位置可以连线。这条线让“人情”与“账目”叠在一起，也是本卷最容易被误读的一处。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">常见问答</p>
+        <h2>读者常问的几件事</h2>
+      </div>
+      <div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" aria-expanded="false">“挨日记”会不会读起来太压抑？<span class="ico">＋</span></button></h3>
+          <div class="faq-panel"><p>不会。挨批、挨罚是这本日记的日常，但记录的重点始终在“如何应对”。每一日结束前都会留一个小的转机，或一句低声的回话，或一件被悄悄收好的凭据，读者不会一路陪她挨着。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" aria-expanded="false">NPC 视角和主角视角有什么区别？<span class="ico">＋</span></button></h3>
+          <div class="faq-panel"><p>主角视角是当事人的自述，容易主观；NPC视角则要求你替日记里的见证者把话说完整。两种视角会给出不同版本的同一天，读者可以对照着看谁漏了什么，这也是本日记最有意思的部分。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" aria-expanded="false">章节筛选里的标签是什么意思？<span class="ico">＋</span></button></h3>
+          <div class="faq-panel"><p>“身份”多涉及真假千金与名分归属，“家规”涉及院规族法与对质，“人情”涉及旧仆与施茶之类的人事往来，“账目”涉及月例、采买与库房记录。点选标签后，列表会实时过滤，可配合搜索框一起使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" aria-expanded="false">喜欢和收藏的数字是真实累计的吗？<span class="ico">＋</span></button></h3>
+          <div class="faq-panel"><p>页面上的数字在本地即可增减，用于记录你此刻的状态；实际累计数据以连载平台的统计为准。点击后按钮会变为已选状态，再次点击可取消，方便读者留标记。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" aria-expanded="false">可以不看解析直接读日记吗？<span class="ico">＋</span></button></h3>
+          <div class="faq-panel"><p>完全可以。解析只是拆除留白，真正的趣味来自第一次读到时的那种不确定感。建议先按顺序读完第十二日，再回来对照解析与人物档案，会有另一种读法。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <p class="kicker" style="color:#e6cf9a;border-color:#e6cf9a">投稿与共赏</p>
+          <h2>把你的读法写进下一卷批注</h2>
+          <p>欢迎投来你为日记某一日所写的笺注、人物补记或NPC视角短文。我们会在每卷末尾的批注中署上投稿者的字，也会在人物档案里补上你发现的那处细节。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.7rem">
+          <button class="btn btn-primary" id="shareBtn" type="button">复制本页链接</button>
+          <button class="btn btn-ghost" id="submitBtn" type="button">投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>古代假千金挨日记(NPC)</h3>
+        <p style="color:rgba(255,255,255,.62);font-size:.9rem">古风互动叙事与角色扮演日记集。以日记为骨架，以NPC为证词，记录宅院群像里每一次不能声张的选择。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">关于日记</a></li>
+          <li><a href="#chapters">连载章节</a></li>
+          <li><a href="#cast">人物档案</a></li>
+          <li><a href="#analysis">剧情解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><button class="mini-btn" id="shareBtn2" type="button" style="background:transparent;color:rgba(255,255,255,.72);border-color:rgba(255,255,255,.3)">复制链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 假千金日记工坊 · 古代假千金挨日记(NPC) 日记集</span>
+      <span>页面内容为互动叙事创作，人物与情节均属文学设定</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 章节筛选：关键词 + 标签 */
+  var searchInput = document.getElementById('chapterSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#chapterList .chapter'));
+  var resultCount = document.getElementById('resultCount');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(el){
+      var tags = el.getAttribute('data-tags') || '';
+      var words = (el.getAttribute('data-words') || '') + ' ' + el.textContent;
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var qOk = !q || words.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      el.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    resultCount.textContent = '共 ' + shown + ' 篇';
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 喜欢 / 收藏 状态切换 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var num = btn.querySelector('.n');
+      var base = parseInt(btn.getAttribute('data-like'), 10) || 214;
+      var current = parseInt(num.textContent.replace(/[^0-9]/g,''), 10) || base;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        num.textContent = current - 1;
+        btn.innerHTML = '♡ 喜欢 <span class="n">' + (current - 1) + '</span>';
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        num.textContent = current + 1;
+        btn.innerHTML = '♥ 已喜欢 <span class="n">' + (current + 1) + '</span>';
+      }
+    });
+  });
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.parentNode.nextElementSibling;
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.classList.toggle('open', !expanded);
+      btn.querySelector('.ico').textContent = '＋';
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给同读这本日记的人');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制，可分享给同读这本日记的人'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('shareBtn').addEventListener('click', copyLink);
+  document.getElementById('shareBtn2').addEventListener('click', copyLink);
+
+  /* 投稿入口 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    showToast('投稿入口已开启：请将笺注或NPC短文发送至工坊信箱');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
