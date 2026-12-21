@@ -1,0 +1,1019 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抹布文by笔趣阁_抹布文在线阅读_抹布文全集目录</title>
+<meta name="description" content="抹布文by笔趣阁官方阅读站，提供抹布文完整目录、最新章节、人物设定与分卷导读，支持关键词检索与章节定位，阅读体验清爽无干扰。">
+<meta name="keywords" content="抹布文,抹布文by笔趣阁,抹布文在线阅读,抹布文目录,抹布文最新章节">
+<link rel="canonical" href="https://www.mabu-wen-biquge.example/">
+<meta property="og:title" content="抹布文by笔趣阁_抹布文在线阅读_抹布文全集目录">
+<meta property="og:description" content="抹布文by笔趣阁阅读站：分卷目录、阅读指引、人物档案与检索工具一站齐备。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f4f7a;
+  --brand-2:#3f7d8c;
+  --brand-3:#7fb2c4;
+  --accent:#c96a4b;
+  --ink:#1e2530;
+  --ink-2:#4a5666;
+  --line:#d9e2ea;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --soft:#eaf2f6;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,54,80,.10);
+  --shadow-sm:0 4px 14px rgba(31,54,80,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px;
+}
+::selection{background:var(--brand-3);color:#0d1b22;}
+
+/* ============ 顶部导航 ============ */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  max-width:1180px;margin:0 auto;padding:.7rem 1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:var(--shadow-sm);
+}
+.nav-links{
+  display:flex;gap:.2rem;margin-left:auto;list-style:none;padding:0;
+}
+.nav-links a{
+  padding:.5rem .7rem;border-radius:9px;font-size:.93rem;color:var(--ink-2);
+  font-weight:600;transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:var(--soft);color:var(--brand);}
+.nav-links a.current{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;margin-left:auto;
+  width:44px;height:44px;border:1px solid var(--line);border-radius:12px;
+  background:#fff;cursor:pointer;padding:0;
+}
+.nav-toggle span{
+  display:block;width:20px;height:2px;background:var(--brand);margin:4px auto;
+  transition:transform .25s,opacity .2s;
+}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 460px at 82% -10%, rgba(127,178,196,.45), transparent 62%),
+    radial-gradient(700px 400px at 0% 100%, rgba(201,106,75,.16), transparent 60%),
+    linear-gradient(160deg,#eef5f9 0%,#e3eef4 55%,#dceae9 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:3.2rem 1rem 2.6rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-2);
+  font-size:.8rem;font-weight:700;padding:.3rem .75rem;border-radius:999px;
+  box-shadow:var(--shadow-sm);
+}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);}
+.hero h1{
+  font-size:clamp(1.8rem,4.2vw,2.9rem);line-height:1.25;margin:.9rem 0 .8rem;
+  letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand-2);}
+.hero p.lead{
+  font-size:clamp(.98rem,1.5vw,1.08rem);color:var(--ink-2);max-width:38em;margin:0 0 1.4rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  border-radius:12px;padding:.72rem 1.25rem;font-size:.95rem;font-weight:700;
+  border:1px solid transparent;transition:transform .18s,box-shadow .2s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm);}
+.btn-primary:hover{background:#25415f;color:#fff;transform:translateY(-2px);box-shadow:var(--shadow);}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);}
+.btn-ghost:hover{background:var(--soft);transform:translateY(-2px);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1.8rem;
+}
+.stat{
+  background:rgba(255,255,255,.8);border:1px solid var(--line);border-radius:14px;
+  padding:.75rem .8rem;text-align:center;
+}
+.stat b{display:block;font-size:1.25rem;color:var(--brand);}
+.stat span{font-size:.78rem;color:var(--ink-2);}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;
+  transform:rotate(-1.5deg);transition:transform .4s;
+}
+.hero-figure:hover{transform:rotate(0deg) scale(1.01);}
+.hero-figure figcaption{
+  background:#fff;font-size:.78rem;color:var(--ink-2);padding:.55rem .8rem;
+}
+
+/* ============ 通用区块 ============ */
+section{padding:3rem 0;}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1rem;}
+.sec-head{margin-bottom:1.6rem;}
+.sec-head .eyebrow{
+  color:var(--brand-2);font-weight:800;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;
+}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.3rem 0 .5rem;line-height:1.35;
+}
+.sec-head p{color:var(--ink-2);margin:0;max-width:46em;}
+
+/* ============ 搜索与筛选 ============ */
+.tools{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow-sm);
+}
+.search-box{
+  display:flex;flex:1 1 260px;gap:.5rem;min-width:0;
+}
+.search-box input{
+  flex:1;min-width:0;font-family:inherit;font-size:.95rem;color:var(--ink);
+  padding:.68rem .9rem;border:1px solid var(--line);border-radius:11px;background:#fbfdfe;
+}
+.search-box input::placeholder{color:#93a4b5;}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  font-family:inherit;cursor:pointer;font-size:.85rem;font-weight:700;
+  padding:.45rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-note{
+  font-size:.85rem;color:var(--ink-2);margin:.9rem .2rem 0;
+}
+.result-note strong{color:var(--brand);}
+
+/* ============ 卷册网格 ============ */
+.grid{
+  display:grid;gap:1.1rem;
+  grid-template-columns:repeat(auto-fill,minmax(255px,1fr));
+  margin-top:1.2rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:var(--shadow-sm);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;gap:.6rem;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-3);}
+.card.is-hidden{display:none;}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:.5rem;}
+.tag{
+  font-size:.74rem;font-weight:800;letter-spacing:.5px;padding:.22rem .6rem;border-radius:8px;
+  background:var(--soft);color:var(--brand-2);
+}
+.tag.accent{background:#fdeee8;color:#a94b2c;}
+.card h3{font-size:1.05rem;margin:.1rem 0 0;line-height:1.5;}
+.card p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1;}
+.card-meta{font-size:.78rem;color:#7d8b9b;border-top:1px dashed var(--line);padding-top:.6rem;}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;}
+.mini{
+  font-family:inherit;cursor:pointer;font-size:.8rem;font-weight:700;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:10px;padding:.4rem .7rem;transition:all .18s;
+}
+.mini:hover{border-color:var(--brand-3);color:var(--brand);background:var(--soft);}
+.mini[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff;}
+.mini.like[data-on="1"]{background:var(--brand-2);border-color:var(--brand-2);color:#fff;}
+
+/* ============ 阅读指引（图文） ============ */
+.two-col{
+  display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center;
+}
+.figure-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow-sm);
+}
+.figure-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.figure-card figcaption{font-size:.82rem;color:var(--ink-2);padding:.7rem .9rem;}
+.list{margin:0;padding:0;list-style:none;display:grid;gap:.7rem;}
+.list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem .95rem;
+  font-size:.93rem;color:var(--ink-2);box-shadow:var(--shadow-sm);
+  display:flex;gap:.6rem;
+}
+.list li b{color:var(--brand);flex:0 0 auto;}
+
+/* ============ 人物档案 ============ */
+.people{
+  display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+}
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow-sm);transition:transform .22s,box-shadow .22s;
+}
+.person:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.person img{aspect-ratio:1/1;object-fit:cover;width:100%;}
+.person-body{padding:.9rem 1rem 1.05rem;}
+.person-body h3{margin:.1rem 0 .35rem;font-size:1rem;}
+.person-body p{font-size:.86rem;color:var(--ink-2);margin:0 0 .7rem;}
+
+/* ============ 数据条 ============ */
+.strip{
+  background:linear-gradient(120deg,var(--brand) 0%,#2a5a68 55%,var(--brand-2) 100%);
+  color:#eaf4f8;
+}
+.strip .wrap{padding:2.4rem 1rem;}
+.strip h2{color:#fff;margin:0 0 1.2rem;font-size:clamp(1.25rem,2.4vw,1.65rem);}
+.strip-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;}
+.strip-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:14px;padding:1rem;
+}
+.strip-card b{display:block;font-size:1.5rem;color:#fff;}
+.strip-card span{font-size:.85rem;color:#cfe2ea;}
+
+/* ============ 时间线 ============ */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.2rem;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.35rem 1.1rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-.62rem;top:.45rem;width:12px;height:12px;
+  border-radius:50%;background:var(--brand-2);border:3px solid #fff;box-shadow:0 0 0 2px var(--line);
+}
+.timeline time{display:block;font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:.5px;}
+.timeline h3{margin:.15rem 0 .3rem;font-size:1rem;}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* ============ 评论区 ============ */
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;box-shadow:var(--shadow-sm);margin-bottom:.9rem;
+}
+.comment-head{display:flex;align-items:center;gap:.6rem;margin-bottom:.4rem;}
+.avatar{
+  width:36px;height:36px;border-radius:50%;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-3),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-weight:800;font-size:.85rem;
+}
+.comment-head b{font-size:.92rem;}
+.comment-head time{font-size:.76rem;color:#8695a5;margin-left:auto;}
+.comment p{margin:.2rem 0 .7rem;font-size:.92rem;color:var(--ink-2);}
+.comment-more{display:none;font-size:.9rem;color:var(--ink-2);border-left:2px solid var(--brand-3);padding-left:.8rem;margin-bottom:.6rem;}
+.comment-more.show{display:block;}
+
+/* ============ FAQ ============ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;
+  box-shadow:var(--shadow-sm);
+}
+.faq-item summary{
+  cursor:pointer;list-style:none;padding:.95rem 1.1rem;font-weight:700;font-size:.96rem;
+  display:flex;align-items:center;gap:.6rem;
+}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::after{
+  content:"+";margin-left:auto;color:var(--brand-2);font-weight:800;font-size:1.15rem;transition:transform .2s;
+}
+.faq-item[open] summary::after{transform:rotate(45deg);}
+.faq-item summary:hover{background:var(--soft);}
+.faq-item .faq-body{padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-2);}
+
+/* ============ 页脚 ============ */
+footer{
+  background:#16222f;color:#b8c7d4;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+footer p{font-size:.88rem;margin:0 0 .8rem;color:#9fb1c1;}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem;}
+footer a{color:#b8c7d4;}
+footer a:hover{color:var(--brand-3);}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;color:#7f93a4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ============ 悬浮按钮 & Toast ============ */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);font-size:1.05rem;font-weight:800;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .2s;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{transform:translateY(-3px);background:var(--soft);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1e2530;color:#fff;font-size:.88rem;padding:.7rem 1.1rem;border-radius:12px;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;visibility:hidden;
+  transition:opacity .25s,transform .25s,visibility .25s;z-index:90;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* ============ 响应式 ============ */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-figure{max-width:520px;}
+  .two-col{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:.15rem;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;box-shadow:var(--shadow);display:none;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .8rem;}
+  .nav{position:relative;}
+  .hero-inner{padding:2.2rem 1rem 2rem;}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.5rem;}
+  section{padding:2.2rem 0;}
+  .tools{padding:.85rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  body{font-size:.97rem;}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr;}
+  .logo{font-size:1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <nav class="nav" aria-label="主导航">
+    <a class="logo" href="#top" aria-label="抹布文by笔趣阁 首页">
+      <span class="mark" aria-hidden="true">抹</span>
+      <span>抹布文by笔趣阁</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#volumes" class="current">卷册目录</a></li>
+      <li><a href="#guide">阅读指引</a></li>
+      <li><a href="#people">人物档案</a></li>
+      <li><a href="#news">连载动态</a></li>
+      <li><a href="#discuss">书友讨论</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ============ 首屏 ============ -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="badge"><span class="dot" aria-hidden="true"></span>抹布文by笔趣阁 · 官方阅读与目录站</span>
+        <h1 id="heroTitle">抹布文，一部把<em>旧物与人间</em>写进书页的长篇连载</h1>
+        <p class="lead">
+          抹布文by笔趣阁收录这部作品的完整分卷目录、章节定位与阅读指引。从巷口杂货铺的第一块抹布，到码头仓库的最后一盏夜灯，故事沿着潮湿的石板路一路铺开，讲的是清洁、修补、拾捡与被留下的人。你可以在这里检索卷册、收藏想读的章节，也可以在人物档案里先认识主角团，再决定从哪一卷进入。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#volumes">查看抹布文完整目录</a>
+          <a class="btn btn-ghost" href="#guide">阅读指引与设定</a>
+        </div>
+        <div class="hero-stats" aria-label="作品数据概览">
+          <div class="stat"><b>八卷</b><span>已公开卷册</span></div>
+          <div class="stat"><b>一百四十二</b><span>目录内章节</span></div>
+          <div class="stat"><b>持续更新</b><span>抹布文by笔趣阁同步</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/mabuwen-hero/900/640" alt="抹布文by笔趣阁首屏配图：清晨老巷的石板路与晾晒的布巾" width="900" height="640" loading="eager" decoding="async">
+        <figcaption>抹布文的故事起点：清晨六点的老巷，晾在竹竿上的布巾还在滴水。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ 卷册目录 ============ -->
+  <section id="volumes" aria-labelledby="volTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Contents</span>
+        <h2 id="volTitle">抹布文分卷目录与章节检索</h2>
+        <p>按卷册浏览，或直接输入关键词检索章节名、配角名与地名。抹布文by笔趣阁的目录结构保持稳定，每一卷都附有可读的卷前提示，方便新读者判断进入顺序。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">检索抹布文章节</label>
+          <input id="searchInput" type="search" placeholder="输入卷名、章节名或人物名，如：夜灯、阿染、码头" autocomplete="off">
+          <button class="btn btn-primary" id="searchBtn" type="button">检索</button>
+        </div>
+        <div class="chips" role="group" aria-label="按类型筛选卷册">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="main" aria-pressed="false">主线卷</button>
+          <button class="chip" data-filter="side" aria-pressed="false">番外卷</button>
+          <button class="chip" data-filter="new" aria-pressed="false">新近更新</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">当前显示 <strong>8</strong> 卷，共<strong>142</strong>章。输入关键词即可快速定位抹布文章节。</p>
+
+      <div class="grid" id="volumeGrid">
+        <article class="card" data-cat="main" data-key="第一卷 巷口 杂货铺 抹布 潮气 阿染">
+          <div class="card-top"><span class="tag">主线卷</span><span class="tag accent">卷一</span></div>
+          <h3>第一卷 · 巷口杂货铺的潮气</h3>
+          <p>抹布文开篇，从一块被反复搓洗的棉布写起。杂货铺的柜台后面挂着三条抹布，每条对应一个人的习惯与脾气，也对应一段说不出口的往事。</p>
+          <div class="card-actions">
+            <button class="mini like" type="button" data-like="38">赞 38</button>
+            <button class="mini fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+          <div class="card-meta">全 18 章 · 约 4.6 万字 · 入口推荐</div>
+        </article>
+
+        <article class="card" data-cat="main" data-key="第二卷 雨巷 修补 针脚 老裁缝 抹布文">
+          <div class="card-top"><span class="tag">主线卷</span><span class="tag accent">卷二</span></div>
+          <h3>第二卷 · 雨巷里的针脚</h3>
+          <p>雨季来临，抹布文把镜头移进裁缝铺。旧衣与旧布被重新裁开，人与人之间的缝隙也用同一种方式缝合，只是针脚深浅不同。</p>
+          <div class="card-actions">
+            <button class="mini like" type="button" data-like="27">赞 27</button>
+            <button class="mini fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+          <div class="card-meta">全 20 章 · 约 5.2 万字</div>
+        </article>
+
+        <article class="card" data-cat="main" data-key="第三卷 码头 仓库 夜灯 抹布 搬运工 抹布文">
+          <div class="card-top"><span class="tag">主线卷</span><span class="tag accent">卷三</span></div>
+          <h3>第三卷 · 码头的夜灯</h3>
+          <p>故事第一次离开老街。抹布文中的码头仓库终年潮湿，抹布在这里不再只是清洁工具，而是辨认货物的记号，是夜里唯一亮着的信物。</p>
+          <div class="card-actions">
+            <button class="mini like" type="button" data-like="41">赞 41</button>
+            <button class="mini fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+          <div class="card-meta">全 22 章 · 约 5.8 万字</div>
+        </article>
+
+        <article class="card" data-cat="main" data-key="第四卷 集市 早市 摊主 抹布文 回忆">
+          <div class="card-top"><span class="tag">主线卷</span><span class="tag accent">卷四</span></div>
+          <h3>第四卷 · 早市的第一遍水</h3>
+          <p>天没亮，摊主们已经用抹布把案板擦过三遍。抹布文在这一卷里把时间写慢，让每个角色的早市习惯暴露他们的来处。</p>
+          <div class="card-actions">
+            <button class="mini like" type="button" data-like="33">赞 33</button>
+            <button class="mini fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+          <div class="card-meta">全 19 章 · 约 5.0 万字</div>
+        </article>
+
+        <article class="card" data-cat="main" data-key="第五卷 台风 断水 邻里 抹布文 群像">
+          <div class="card-top"><span class="tag">主线卷</span><span class="tag accent">卷五</span></div>
+          <h3>第五卷 · 台风过境的三天</h3>
+          <p>断水断电，整条街靠彼此的水桶与抹布撑过去。抹布文写群像最见功力的一卷，冲突与体谅都在同一块湿布上来回擦拭。</p>
+          <div class="card-actions">
+            <button class="mini like" type="button" data-like="56">赞 56</button>
+            <button class="mini fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+          <div class="card-meta">全 21 章 · 约 5.6 万字</div>
+        </article>
+
+        <article class="card" data-cat="new" data-key="第六卷 搬迁 告别 空屋 抹布文 最新章节">
+          <div class="card-top"><span class="tag">新近更新</span><span class="tag accent">卷六</span></div>
+          <h3>第六卷 · 搬到新街的那天</h3>
+          <p>老巷要拆，抹布文的主角团开始一次体面的告别。空屋里最后一块抹布被叠好放进纸箱，读者会明白为什么有的东西不能扔。</p>
+          <div class="card-actions">
+            <button class="mini like" type="button" data-like="62">赞 62</button>
+            <button class="mini fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+          <div class="card-meta">全 17 章 · 约 4.4 万字 · 近期更新</div>
+        </article>
+
+        <article class="card" data-cat="side" data-key="番外 一卷 阿染 童年 抹布文">
+          <div class="card-top"><span class="tag">番外卷</span><span class="tag accent">番外一</span></div>
+          <h3>番外一 · 阿染的七岁</h3>
+          <p>从最小主角的视角回看抹布文的起点。一块过大的抹布、一个够不着的晾衣绳，构成了她最早关于"干净"的定义。</p>
+          <div class="card-actions">
+            <button class="mini like" type="button" data-like="24">赞 24</button>
+            <button class="mini fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+          <div class="card-meta">全 14 章 · 约 3.2 万字</div>
+        </article>
+
+        <article class="card" data-cat="side" data-key="番外 老裁缝 手记 抹布文">
+          <div class="card-top"><span class="tag">番外卷</span><span class="tag accent">番外二</span></div>
+          <h3>番外二 · 老裁缝的工具手记</h3>
+          <p>以手记体记录抹布文中出现的每一件旧工具：剪子、粉笔、铜尺与那块从不出借的灰抹布。读完再看正文，处处都有回声。</p>
+          <div class="card-actions">
+            <button class="mini like" type="button" data-like="19">赞 19</button>
+            <button class="mini fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+          <div class="card-meta">全 11 章 · 约 2.6 万字</div>
+        </article>
+      </div>
+
+      <p class="result-note" id="emptyNote" hidden>没有找到匹配的卷册，换个关键词试试，例如"夜灯""针脚""台风"。</p>
+    </div>
+  </section>
+
+  <!-- ============ 阅读指引 ============ -->
+  <section id="guide" aria-labelledby="guideTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Reading Guide</span>
+        <h2 id="guideTitle">抹布文怎么读：三条入门路径与阅读顺序</h2>
+        <p>抹布文是可以跳读的作品，但不同路径得到的体验差别很大。下面给出三种被读者验证过的顺序，并附上每卷的阅读节拍提示。</p>
+      </div>
+
+      <div class="two-col">
+        <figure class="figure-card">
+          <img src="https://picsum.photos/seed/mabuwen-guide/900/560" alt="抹布文阅读指引配图：窗边的竹匾、叠好的布巾与一本书" width="900" height="560" loading="lazy" decoding="async">
+          <figcaption>抹布文阅读指引：作者在连载期间整理的布巾与书稿，卷册顺序因此被反复调整。</figcaption>
+        </figure>
+        <ul class="list">
+          <li><b>顺读</b><span>卷一至卷六依次推进。抹布文的情绪曲线在第三卷和第五卷各有一次抬升，顺读最能体会这种节奏。</span></li>
+          <li><b>群像切入</b><span>从第五卷"台风过境"读起，人物关系最密集，读完再回头补一、二卷，等于先看结果再看因由。</span></li>
+          <li><b>手记切入</b><span>先读番外二《老裁缝的工具手记》，用器物建立世界感，再进入正文，对抹布文里大量旧物的描写会更有耐心。</span></li>
+          <li><b>节奏提示</b><span>每卷前 3 章多为铺垫，中段进入对话密集区，卷末两章通常是时间跳跃，适合留到安静时段再读。</span></li>
+          <li><b>检索建议</b><span>抹布文by笔趣阁的目录支持章节名检索，输入地名或器物名往往比输入人名更快命中。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 人物档案 ============ -->
+  <section id="people" aria-labelledby="peopleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Characters</span>
+        <h2 id="peopleTitle">抹布文人物档案</h2>
+        <p>点击人物卡片可查看简短设定与出场卷次。抹布文的角色大多以职业或习惯称呼，姓名反而出现得很晚，这一点构成全书独特的称呼系统。</p>
+      </div>
+      <div class="people" id="peopleGrid">
+        <article class="person">
+          <img src="https://picsum.photos/seed/mabuwen-p1/480/480" alt="抹布文人物档案：阿染，十八岁，杂货铺帮工，习惯把抹布拧三遍" width="480" height="480" loading="lazy" decoding="async">
+          <div class="person-body">
+            <h3>阿染</h3>
+            <p>杂货铺帮工，抹布文的第一视角承担者。她拧抹布永远拧三遍，第三遍是为了把情绪也挤出去。</p>
+            <button class="mini open-person" type="button" data-name="阿染" data-info="出场：卷一至卷六全部主线，番外一独立成卷。人物关键词：抹布、晾衣绳、早市、码头夜灯。">查看设定</button>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://picsum.photos/seed/mabuwen-p2/480/480" alt="抹布文人物档案：老裁缝，雨巷裁缝铺主人，拥有一块从不出借的灰抹布" width="480" height="480" loading="lazy" decoding="async">
+          <div class="person-body">
+            <h3>老裁缝</h3>
+            <p>雨巷裁缝铺主人。铺里所有布料都可以卖，只有一块灰抹布从不出借，抹布文据此写出整卷的克制。</p>
+            <button class="mini open-person" type="button" data-name="老裁缝" data-info="出场：卷二为核心卷，卷五、卷六以回忆方式登场。人物关键词：针脚、铜尺、灰抹布、旧衣。">查看设定</button>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://picsum.photos/seed/mabuwen-p3/480/480" alt="抹布文人物档案：仓库看守，码头夜灯的点灯人，说话极慢" width="480" height="480" loading="lazy" decoding="async">
+          <div class="person-body">
+            <h3>仓库看守</h3>
+            <p>码头仓库的点灯人。说话极慢，但每句话都对应一次实际的整理动作，抹布文里最稳的支点之一。</p>
+            <button class="mini open-person" type="button" data-name="仓库看守" data-info="出场：卷三为主，卷四下、卷六上再次出现。人物关键词：夜灯、货号、潮湿、记号布。">查看设定</button>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://picsum.photos/seed/mabuwen-p4/480/480" alt="抹布文人物档案：早市摊主，案板擦三遍的摊主，擅长记住每个老客的口味" width="480" height="480" loading="lazy" decoding="async">
+          <div class="person-body">
+            <h3>早市摊主</h3>
+            <p>案板要擦三遍才肯开张。记性极好，抹布文里几乎所有的旧消息都由她无意间说出。</p>
+            <button class="mini open-person" type="button" data-name="早市摊主" data-info="出场：卷四为核心，卷一至卷六穿插出现。人物关键词：早市、案板、水桶、街坊消息。">查看设定</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 数据条 ============ -->
+  <section class="strip" aria-labelledby="stripTitle" style="padding:0;">
+    <div class="wrap">
+      <h2 id="stripTitle">抹布文by笔趣阁 连载数据一览</h2>
+      <div class="strip-grid">
+        <div class="strip-card"><b>142</b><span>目录内已公开章节</span></div>
+        <div class="strip-card"><b>36.4 万</b><span>正文累计字数</span></div>
+        <div class="strip-card"><b>8</b><span>分卷（含两卷番外）</span></div>
+        <div class="strip-card"><b>2026/12/3</b><span>最近一次目录校对</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 连载动态 ============ -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Updates</span>
+        <h2 id="newsTitle">抹布文连载动态与目录调整记录</h2>
+        <p>抹布文by笔趣阁会同步记录目录层面的变动：卷序调整、章节合并、番外增补。以下为近期的整理记录，按时间倒序排列。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026-12-03</time>
+          <h3>第八卷目录校对完成</h3>
+          <p>抹布文两卷番外的章序重新核对，番外二的器物条目与正文出现顺序对齐，检索条目同步更新。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-21">2026-11-21</time>
+          <h3>第六卷进入更新收尾</h3>
+          <p>第六卷《搬到新街的那天》最后三章公开。抹布文在这一卷处理"告别"的方式相当克制，评论区讨论集中于结尾的空屋段落。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-06">2026-11-06</time>
+          <h3>检索支持地名与器物名</h3>
+          <p>抹布文目录检索新增对地名、器物名的匹配，输入"夜灯""铜尺""案板"均可直接命中相关卷册。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-18">2026-10-18</time>
+          <h3>第五卷群像段落注释增补</h3>
+          <p>卷五台风三天的邻里关系做了两处交叉说明，帮助新读者理解抹布文中反复出现的"水桶"与"分摊"概念。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-29">2026-09-29</time>
+          <h3>首屏导读更新</h3>
+          <p>抹布文by笔趣阁的阅读指引增加"手记切入"路径，番外二被正式列为入门可选入口。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ 评论讨论 ============ -->
+  <section id="discuss" aria-labelledby="discussTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Community</span>
+        <h2 id="discussTitle">书友讨论：抹布文里最难忘的一块布</h2>
+        <p>来自读者的短评与讨论记录，涉及抹布文的卷册顺序、人物称呼与旧物描写。点击"展开全文"查看完整内容。</p>
+      </div>
+
+      <article class="comment">
+        <div class="comment-head">
+          <span class="avatar" aria-hidden="true">秋</span>
+          <b>秋分不吃糖</b>
+          <time datetime="2026-11-28">2026-11-28</time>
+        </div>
+        <p>卷五台风那段我读了两遍，不是因为情节，是因为抹布文把"邻里"写成了具体的水桶数量。</p>
+        <div class="comment-more">展开后的补充：断水第二天早上，每一家把水桶放在门口的位置，后来就成了默契的排队顺序。作者没有解释，读者自己看懂了。这种写法在抹布文里反复出现，几乎成了标志。</div>
+        <button class="mini more-btn" type="button" aria-expanded="false">展开全文</button>
+        <button class="mini like" type="button" data-like="17">赞 17</button>
+      </article>
+
+      <article class="comment">
+        <div class="comment-head">
+          <span class="avatar" aria-hidden="true">石</span>
+          <b>石阶上的猫</b>
+          <time datetime="2026-11-19">2026-11-19</time>
+        </div>
+        <p>我是从番外二《老裁缝的工具手记》进来的，读完再回头看卷二，很多细节一下活了。</p>
+        <div class="comment-more">展开后的补充：手记里把每件工具都写成有脾气的存在，铜尺最重、粉笔最急、灰抹布最沉默。回到正文以后，老裁缝的每个动作都能对上号，抹布文的器物系统不是装饰，是叙事的一部分。</div>
+        <button class="mini more-btn" type="button" aria-expanded="false">展开全文</button>
+        <button class="mini like" type="button" data-like="12">赞 12</button>
+      </article>
+
+      <article class="comment">
+        <div class="comment-head">
+          <span class="avatar" aria-hidden="true">南</span>
+          <b>南岸的风</b>
+          <time datetime="2026-11-08">2026-11-08</time>
+        </div>
+        <p>第六卷结尾那段空屋描写，语气太稳了，我一度以为是作者的私人记录。</p>
+        <div class="comment-more">展开后的补充：抹布文处理告别的方式一向如此，不写眼泪，只写物品被依次收进纸箱的顺序。那块叠好的抹布排在最后，读者自然明白它的分量。</div>
+        <button class="mini more-btn" type="button" aria-expanded="false">展开全文</button>
+        <button class="mini like" type="button" data-like="25">赞 25</button>
+      </article>
+
+      <div class="card-actions" style="margin-top:1rem;">
+        <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        <button class="btn btn-ghost" id="shareTip" type="button">分享给书友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于抹布文by笔趣阁的常见问题</h2>
+        <p>关于卷册顺序、检索方式、番外归属与目录更新频率的说明。仍有疑问可在页脚留下反馈。</p>
+      </div>
+
+      <details class="faq-item" open>
+        <summary>抹布文有多少卷，应该从哪一卷开始读？</summary>
+        <div class="faq-body">目前公开八卷，其中六卷为主线、两卷为番外。多数新读者从第一卷开始；如果偏好群像与密集人物关系，可以从第五卷"台风过境的三天"切入，再回补前两卷。</div>
+      </details>
+      <details class="faq-item">
+        <summary>抹布文by笔趣阁的目录检索支持哪些关键词？</summary>
+        <div class="faq-body">支持卷名、章节名、人物称呼、地名与器物名。输入"夜灯""铜尺""案板""针脚"等词可快速命中相关卷册，检索结果会即时过滤卡片并更新计数。</div>
+      </details>
+      <details class="faq-item">
+        <summary>番外两卷是否必须读？</summary>
+        <div class="faq-body">不是必须，但建议至少先读番外二《老裁缝的工具手记》。抹布文里有大量关于旧物的描写，手记提供了理解这些描写的器物逻辑，读正文时会明显顺畅。</div>
+      </details>
+      <details class="faq-item">
+        <summary>目录多久校对一次？</summary>
+        <div class="faq-body">抹布文by笔趣阁按更新周期同步核对章序，通常在每次新章公开后一周内完成一次目录校对，变动会记录在"连载动态"时间线中。</div>
+      </details>
+      <details class="faq-item">
+        <summary>为什么角色多用称呼而不是姓名？</summary>
+        <div class="faq-body">这是抹布文的称呼系统设定：角色在出现初期只以职业或习惯被称呼，姓名出现得很晚。作者借这套称呼强调人物与日常劳动的关系，也让读者先记住动作，再记住人。</div>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>抹布文by笔趣阁</h3>
+        <p>抹布文by笔趣阁是围绕长篇连载作品《抹布文》建立的目录与阅读指引站，提供分卷目录、章节检索、人物档案与连载动态，帮助读者以合适的方式进入这段关于旧物与日常的故事。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#volumes">抹布文卷册目录</a></li>
+          <li><a href="#guide">阅读指引</a></li>
+          <li><a href="#people">人物档案</a></li>
+          <li><a href="#news">连载动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容索引</h3>
+        <ul>
+          <li><a href="#volumes">抹布文在线阅读</a></li>
+          <li><a href="#volumes">抹布文全集目录</a></li>
+          <li><a href="#news">抹布文最新章节</a></li>
+          <li><a href="#people">抹布文人物设定</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 抹布文by笔趣阁 · 目录校对日期 2026/12/3</span>
+      <span>本站内容为作品导读与目录整理，仅供阅读参考。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.mabu-wen-biquge.example/#website",
+      "name": "抹布文by笔趣阁",
+      "url": "https://www.mabu-wen-biquge.example/",
+      "inLanguage": "zh-CN",
+      "description": "抹布文by笔趣阁，提供抹布文分卷目录、章节检索、人物档案与阅读指引。",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.mabu-wen-biquge.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.mabu-wen-biquge.example/#book",
+      "name": "抹布文",
+      "alternateName": "抹布文by笔趣阁",
+      "bookEdition": "卷一至卷六及番外两卷",
+      "numberOfPages": "142章",
+      "inLanguage": "zh-CN",
+      "description": "抹布文是一部长篇连载作品，以旧物、清洁与修补为线索，书写一条老街的人间日常。",
+      "publisher": {
+        "@type": "Organization",
+        "name": "抹布文by笔趣阁",
+        "url": "https://www.mabu-wen-biquge.example/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "抹布文有多少卷，应该从哪一卷开始读？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "目前公开八卷，其中六卷为主线、两卷为番外。多数新读者从第一卷开始，偏好群像的读者可从第五卷切入。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "抹布文by笔趣阁的目录检索支持哪些关键词？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "支持卷名、章节名、人物称呼、地名与器物名，检索结果会即时过滤卡片并更新计数。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(navLinks.querySelectorAll('a'), function(a){
+        a.classList.remove('current');
+      });
+      e.target.classList.add('current');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 卷册检索 + 标签筛选 ---------- */
+  var grid = document.getElementById('volumeGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || (card.dataset.cat === activeFilter);
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var qOk = (q === '') || text.indexOf(q) !== -1;
+      var visible = catOk && qOk;
+      card.classList.toggle('is-hidden', !visible);
+      if(visible){ shown++; }
+    });
+    resultNote.innerHTML = '当前显示 <strong>' + shown + '</strong> 卷，共<strong>142</strong>章。' +
+      (q ? '检索词“' + escapeHtml(searchInput.value.trim()) + '”的结果已列出。' : '输入关键词即可快速定位抹布文章节。');
+    emptyNote.hidden = shown !== 0;
+  }
+  function escapeHtml(s){
+    return s.replace(/[&<>"']/g, function(c){
+      return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c];
+    });
+  }
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var shown = cards.filter(function(c){ return !c.classList.contains('is-hidden'); }).length;
+    if(shown === 0){
+      showToast('没有匹配的卷册，试试“夜灯”“针脚”或“台风”');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.like');
+    if(!btn) return;
+    var base = parseInt(btn.dataset.like || '0', 10);
+    var on = btn.dataset.on === '1';
+    if(on){
+      btn.dataset.on = '0';
+      btn.textContent = '赞 ' + base;
+    }else{
+      btn.dataset.on = '1';
+      btn.textContent = '已赞 ' + (base + 1);
+      showToast('感谢支持，已记录你的点赞');
+    }
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.fav');
+    if(!btn) return;
+    var pressed = btn.getAttribute('aria-pressed') === 'true';
+    btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+    btn.textContent = pressed ? '收藏' : '已收藏';
+    showToast(pressed ? '已取消收藏该卷册' : '已收藏该卷册，方便稍后回来读');
+  });
+
+  /* ---------- 人物设定弹窗（使用 Toast 呈现） ---------- */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.open-person');
+    if(!btn) return;
+    showToast(btn.dataset.name + '：' + btn.dataset.info);
+  });
+
+  /* ---------- 评论展开 ---------- */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.more-btn');
+    if(!btn) return;
+    var more = btn.closest('.comment').querySelector('.comment-more');
+    var expanded = btn.getAttribute('aria-expanded') === 'true';
+    more.classList.toggle('show', !expanded);
+    btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+    btn.textContent = expanded ? '展开全文' : '收起全文';
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }, function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('本页链接已复制'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- 分享提示 ---------- */
+  document.getElementById('shareTip').addEventListener('click', function(){
+    showToast('分享方式：复制本页链接后发送给书友，或长按页面地址栏转发');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
